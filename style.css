@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    border: 2px solid black;
+    width: 60%;
+    margin:  40px auto;
+    background-color: rgb(80, 68, 68);
+
+}
+header{
+    background-color: rgb(234, 205, 191);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 70px;
+    
+}
+.haut{
+    background-color: rgb(234, 205, 191);
+}
+nav{
+    display: flex;
+    gap: 40px;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+.logo{
+    position: relative;
+    right: 20px;
+}
+.logo a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    right: 20px;
+}
+.fa-search{
+    position: relative;
+    left: ;
+}
+.fa-java{
+    font-size: 70px;
+}
+.haut img{
+    position: relative;
+    bottom: 90px;
+}
+.milieux1{
+    background-color: rgb(234, 205, 191);
+    height: 600px;
+}
+.liste{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    position: relative;
+    bottom: 90px;
+}
+.liste p{
+    font-size: 25px;
+}
+.un{
+    background-image: url(images.jfif);
+    height: 200px;
+    font-size: 50px;
+    border-radius: 20px;
+    width: 30%;
+}
+.deux{
+    background-image: url(téléchargement.jfif);
+    height: 200px;
+    font-size: 30px;
+    border-radius: 20px;
+    width: 30%;
+}
+.trois{
+    background-image: url(images\ \(1\).jfif);
+    font-size: 50px;
+    height: 200px;
+    border-radius: 20px;
+    width: 30%;
+}
+.tout{
+    display: flex;
+    gap: 40px;
+    margin: 0 50px;
+}
+.un span{
+    font-size: 15px;
+    text-align: center;
+    padding: 0 70px;
+}
